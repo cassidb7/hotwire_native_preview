@@ -1,0 +1,12 @@
+<% enabled = hotwire_native_preview_enabled? %>
+<% path = enabled ? "/hotwire_native_preview/disable" : "/hotwire_native_preview/enable" %>
+<% label = enabled ? "[native ON]" : "[native OFF]" %>
+<% background = enabled ? "#1e3a8a" : "#4b5563" %>
+
+<div style="position: fixed; left: 12px; bottom: 12px; z-index: 2147483647;">
+  <%= button_to label,
+      path,
+      method: :post,
+      form: { style: "display: inline;" },
+      style: "appearance: none; border: 0; border-radius: 0; background: #{background}; color: #fff; cursor: pointer; font: 12px/1.2 monospace; padding: 4px 8px;" %>
+</div>
